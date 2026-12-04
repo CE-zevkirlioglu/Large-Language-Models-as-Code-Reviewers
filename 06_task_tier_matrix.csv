@@ -1,0 +1,230 @@
+S id,Label,Study type,necessity_prediction,comment_generation,code_refinement,defect_security_detection,review_evaluation,data_curation,reviewer_recommendation,change_understanding,workflow_integration,human_factors,education,tier_benchmark,tier_human,tier_deployment
+S001,Li et al. 2023,primary_empirical,0,0,0,1,0,1,0,0,0,1,0,1,1,0
+S002,"Lu, Tang & Liu 2023",primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+S003,"Lu, Yu et al. 2023",primary_empirical,1,1,1,0,0,0,0,0,0,0,0,1,0,0
+S004,Paul et al. 2023,primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,1,0
+S005,Soud et al. 2023,primary_empirical,0,0,0,1,0,1,0,0,0,0,0,1,0,0
+S006,Zhao et al. 2023,primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+S007,Zhou et al. 2023,primary_empirical,0,1,1,0,1,0,0,0,0,0,0,1,0,0
+S008,Almeida et al. 2024,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,0,1,0
+S009,Ben Sghaier & Sahraoui 2024,primary_empirical,1,1,1,0,0,0,0,0,0,0,0,1,0,0
+S010,Cirisci et al. 2024,primary_empirical,0,0,0,0,1,1,0,0,0,0,0,1,1,0
+S011,Davila et al. 2024,secondary,0,1,0,0,0,0,0,1,1,1,0,0,0,0
+S012,Fan et al. 2025,primary_empirical,0,1,0,0,0,0,0,1,0,0,0,1,1,0
+S013,Frömmgen et al. 2024,primary_empirical,0,0,1,0,0,0,0,0,1,0,0,1,0,1
+S014,Gao et al. 2025,vision_or_proposal,0,1,0,0,0,1,0,0,1,0,0,0,0,0
+S015,Guo et al. 2024,primary_empirical,0,0,1,0,0,1,0,0,0,0,0,1,1,0
+S016,Haider et al. 2024,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+S017,Jensen et al. 2024,primary_empirical,1,0,0,1,0,0,0,0,0,0,0,1,0,0
+S018,Khelifi et al. 2024,primary_empirical,0,0,0,0,1,0,0,0,1,1,1,0,1,0
+S019,Kumar & Chimalakonda 2024,primary_empirical,1,1,1,0,0,0,0,0,0,0,0,1,0,0
+S020,Lin et al. 2024,primary_empirical,0,1,0,0,0,1,0,0,0,0,0,1,1,0
+S021,Lu et al. 2024,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,0,1,0
+S022,"Lu, Li et al. 2024",primary_empirical,0,1,0,0,1,1,0,0,0,0,0,1,1,0
+S023,Nashaat & Miller 2024,primary_empirical,1,1,1,0,0,1,0,0,0,0,0,1,1,0
+S024,Olewicki et al. 2024,primary_empirical,1,0,0,0,0,0,0,0,0,1,0,1,1,0
+S025,Olewicki et al. 2024,primary_empirical,0,1,0,0,0,0,0,0,1,1,0,0,1,1
+S026,Pornprasit & Tantithamthavorn 2024,primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+S027,Rahman et al. 2024,vision_or_proposal,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+S028,Rasheed et al. 2024,vision_or_proposal,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+S029,Sakib et al. 2024,primary_empirical,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+S030,Tang et al. 2024,primary_empirical,0,0,1,1,0,0,0,0,0,0,0,1,1,0
+S031,Tufano et al. 2024,primary_empirical,0,1,1,0,1,1,0,0,0,0,0,1,1,0
+S032,Tufano et al. 2025,primary_empirical,0,1,0,1,0,0,0,0,0,1,0,0,1,0
+S033,Vijayvergiya et al. 2024,primary_empirical,0,1,0,0,0,0,0,0,1,1,0,1,1,1
+S034,Watanabe et al. 2024,primary_empirical,0,0,0,0,0,0,0,0,1,1,0,0,0,1
+S035,Widyasari et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,0,1,0,0,1,0
+S036,Xiao et al. 2024,primary_empirical,0,0,0,0,0,0,0,1,1,1,0,0,0,1
+S037,Yu et al. 2024,primary_empirical,0,0,0,1,0,0,0,0,0,0,0,0,1,0
+S038,Yu et al. 2024,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,1,1,0
+S039,Yu et al. 2025,primary_empirical,1,1,0,1,0,1,0,0,0,0,0,1,1,0
+S040,Ahmed & Eisty 2025,primary_empirical,0,0,0,0,1,0,0,0,0,0,0,1,0,0
+S041,AL Mrayat et al. 2025,primary_empirical,0,1,0,1,0,0,0,0,1,0,1,1,1,1
+S042,Alami & Ernst 2025,primary_empirical,0,0,0,0,0,0,0,0,0,1,0,0,1,0
+S043,"Alami, Jensen & Ernst 2025",primary_empirical,0,0,0,0,0,0,0,0,0,1,0,0,1,0
+S044,Amro & Alalfi 2026,primary_empirical,0,0,0,1,1,0,0,0,0,0,0,1,0,0
+S045,Aðalsteinsson et al. 2025,primary_empirical,0,1,0,0,0,0,0,1,1,1,0,0,1,0
+S046,Begolli et al. 2025,primary_empirical,1,1,1,0,0,0,0,0,0,0,0,1,1,0
+S047,Ben Sghaier et al. 2025,primary_empirical,0,1,1,0,1,1,0,0,0,0,0,1,1,0
+S048,Caumartin et al. 2025,primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,1,0
+S049,Centellas-Claros 2025,vision_or_proposal,0,1,1,1,0,1,0,0,0,0,0,0,0,0
+S050,Chen 2025,primary_empirical,0,0,1,1,0,0,0,0,0,0,0,1,0,0
+S051,Chen et al. 2025,primary_empirical,0,0,0,0,1,1,0,0,0,1,0,1,1,0
+S052,"Cihan, Haratian et al. 2025",primary_empirical,0,1,0,0,0,0,0,0,1,1,0,0,1,1
+S053,"Cihan, İçöz et al. 2025",primary_empirical,1,0,1,1,0,0,0,0,0,0,0,1,0,0
+S054,Cohen et al. 2025,primary_empirical,1,0,0,0,0,1,0,0,0,0,0,1,0,0
+S055,Collante et al. 2025,primary_empirical,0,0,0,0,0,0,0,0,1,1,0,0,0,1
+S056,Goldman et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,1,0,0,0,1,1
+S057,Gullstrand Heander et al. 2025,vision_or_proposal,0,0,0,0,0,0,0,1,1,1,0,0,0,0
+S058,Guo et al. 2025,primary_empirical,0,1,0,1,1,0,0,0,0,0,0,1,1,0
+S059,Guo et al. 2025,primary_empirical,0,0,1,0,0,1,0,0,0,0,0,1,1,0
+S060,Heumüller & Ortmeier 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,0,1,0
+S061,Hong & Baik 2025,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+S062,Hu et al. 2025,primary_empirical,1,1,0,1,1,1,0,1,0,0,0,1,0,0
+S063,Işık et al. 2025,primary_empirical,0,0,0,1,0,1,0,0,0,0,0,1,0,0
+S064,Jaoua et al. 2025,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,0,1,0
+S065,Jiang et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+S066,Jin & Chen 2025,primary_empirical,0,0,0,1,1,0,0,0,0,0,0,1,0,0
+S067,Kapadnis et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,0,1,0
+S068,Kazemi et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+S069,Khare et al. 2025,primary_empirical,0,1,0,1,0,0,0,1,1,0,0,0,0,1
+S070,Khemissi et al. 2025,primary_empirical,0,0,0,0,0,0,0,1,1,0,0,1,0,0
+S071,Klishevich et al. 2025,primary_empirical,1,0,0,0,1,0,0,0,0,0,0,1,0,0
+S072,Kolhatkar et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,0,0,1,0,1,0
+S073,Kumar et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,1,1,0,0,1,1
+S074,Lee & Joe 2025,primary_empirical,1,1,0,1,0,0,0,0,0,0,1,1,1,0
+S075,Li et al. 2025,primary_empirical,0,1,0,0,0,1,0,0,0,0,0,1,1,0
+S076,Li et al. 2025,primary_empirical,1,0,0,0,0,0,1,0,0,0,0,1,0,0
+S077,Li et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+S078,Lin et al. 2025,primary_empirical,0,0,1,0,1,1,0,0,0,0,0,1,0,0
+S079,Liu et al. 2025,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,1,1,0
+S080,Liu et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+S081,"Lu, Jiang et al. 2025",primary_empirical,0,1,0,1,1,0,0,0,1,0,0,1,0,0
+S082,Maddila et al. 2025,primary_empirical,0,0,1,0,0,1,0,0,1,1,0,1,0,1
+S083,Mandal & Jiang 2025,primary_empirical,0,1,0,1,0,0,0,0,1,1,0,1,1,0
+S084,Mariotto et al. 2025,primary_empirical,0,0,0,0,1,0,0,1,1,1,0,1,1,0
+S085,Meng et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+S086,Motupalli & Choi 2025,primary_empirical,0,0,0,1,0,0,0,0,0,0,0,1,0,0
+S087,Naik et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+S088,Naulty et al. 2025,primary_empirical,0,1,0,1,0,0,0,0,1,0,0,1,0,0
+S089,Nguyen et al. 2025,primary_empirical,0,0,0,0,1,1,0,0,0,0,0,1,0,0
+S090,Ochodek & Staron 2025,primary_empirical,1,1,0,0,0,1,0,0,1,0,0,1,1,0
+S091,Oukhay et al. 2025,primary_empirical,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+S092,Parra & Willingham 2025,vision_or_proposal,0,1,0,0,0,0,0,1,1,1,1,0,0,0
+S093,Peng et al. 2025,primary_empirical,0,1,0,1,1,0,0,0,1,0,0,1,1,1
+S094,Ramesh et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,1,1,0,0,1,0
+S095,Rao et al. 2025,vision_or_proposal,0,0,0,1,0,0,0,1,1,1,0,0,0,0
+S096,Ren et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+S097,Rybalchenko & Al-Turany 2025,vision_or_proposal,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+S098,T. Sun et al. 2025,primary_empirical,0,1,0,1,1,1,0,0,1,1,0,1,1,1
+S099,Tang et al. 2025,primary_empirical,1,1,1,0,0,0,0,0,0,0,0,1,1,0
+S100,Trakoolgerntong et al. 2025,primary_empirical,0,0,0,0,0,0,0,1,0,1,0,1,1,0
+S101,K. Wang et al. 2025,primary_empirical,0,1,0,1,0,0,0,0,1,1,0,0,1,1
+S102,L. Wang et al. 2025,primary_empirical,0,0,0,0,0,0,1,0,0,0,0,1,0,0
+S103,Wang et al. 2025,primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+S104,Wong et al. 2025,primary_empirical,0,1,0,0,1,1,0,0,1,0,0,1,0,1
+S105,Yu et al. 2025,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,1,0
+S106,Zeng et al. 2025,primary_empirical,0,1,0,1,1,0,0,0,0,0,0,1,1,0
+S107,Adams et al. 2026,primary_empirical,1,0,0,0,0,0,0,0,1,0,0,0,0,1
+S108,Alexopoulos et al. 2026,primary_empirical,0,0,0,1,0,0,0,0,1,0,0,1,1,0
+S109,Altunhan et al. 2026,primary_empirical,0,0,0,1,0,0,0,0,0,0,0,1,0,0
+S110,Amorim et al. 2026,primary_empirical,1,0,0,0,1,0,0,0,0,0,0,1,1,0
+S111,Anindya et al. 2026,primary_empirical,0,0,0,0,0,1,0,0,1,1,0,1,1,0
+S112,Bansal 2026,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,0,1,0
+S113,Ben Sghaier et al. 2027,primary_empirical,0,1,1,0,1,1,0,0,0,0,0,1,1,0
+S114,Biliangadi et al. 2026,vision_or_proposal,0,1,1,0,0,0,0,0,1,0,0,0,0,0
+S115,Borgalli et al. 2026,secondary,0,1,0,1,1,0,0,0,0,0,0,0,0,0
+S116,Centellas-Claros et al. 2026,primary_empirical,0,1,0,0,0,1,0,0,0,0,0,1,0,0
+S117,Charoenwet et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,1,0,0,1,1,1
+S118,Chowdhury et al. 2026,primary_empirical,0,0,0,0,1,0,0,0,1,0,0,0,0,1
+S119,Crupi et al. 2026,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,0,1,0
+S120,Cui 2026,primary_empirical,0,1,0,0,0,0,0,0,0,0,1,0,1,0
+S121,Cynthia et al. 2026a,primary_empirical,0,1,0,0,1,0,0,0,0,1,0,0,1,0
+S122,Cynthia et al. 2026b,primary_empirical,0,1,0,0,1,0,0,0,1,1,0,0,1,1
+S123,Cândido et al. 2027,primary_empirical,0,1,0,0,0,0,0,0,1,1,0,0,1,1
+S124,Davila & Wiese 2026,vision_or_proposal,0,0,0,0,0,0,0,1,1,1,0,0,0,0
+S125,Dorner et al. 2026,primary_empirical,0,0,0,0,0,0,0,0,0,1,0,0,1,0
+S126,Fatima et al. 2026,primary_empirical,0,0,0,0,1,0,0,0,1,1,0,0,1,1
+S127,Gao et al. 2026,primary_empirical,1,1,0,0,0,0,0,0,0,1,0,0,1,0
+S128,Huang et al. 2026,primary_empirical,0,1,0,1,1,0,0,0,0,0,0,1,1,0
+S129,İçöz & Biricik 2026,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,1,1,0
+S130,Janzen et al. 2026,primary_empirical,1,0,0,0,1,0,0,0,0,1,0,1,1,0
+S131,Jin & Chen 2026,primary_empirical,0,0,0,1,1,0,0,0,0,0,0,1,1,0
+S132,Kamalı et al. 2026,vision_or_proposal,0,1,1,0,1,0,1,1,1,1,0,0,0,0
+S133,Karakaya et al. 2026,primary_empirical,0,0,0,0,1,0,0,0,0,1,0,1,1,0
+S134,Khan et al. 2026,secondary,1,1,1,1,1,0,0,1,0,0,0,0,0,0
+S135,Kudum et al. 2026,primary_empirical,1,0,0,0,1,0,0,0,0,0,0,1,0,0
+S136,Kumar 2026,primary_empirical,0,1,0,1,1,0,0,0,0,0,0,1,1,0
+S137,Kumar et al. 2026,primary_empirical,0,1,0,1,1,0,0,0,0,0,0,1,1,0
+S138,Kumar N & Manasa 2026,primary_empirical,0,1,1,1,0,0,0,0,0,0,0,1,1,0
+S139,Laiq et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,0,1,0,0,1,0
+S140,Lamberti 2026,primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+S141,Lee 2026,secondary,0,1,0,1,1,1,0,0,1,0,0,0,0,0
+S142,Li et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,0,0
+S143,Lin et al. 2026,primary_empirical,0,0,0,0,1,0,0,0,1,1,0,1,1,1
+S144,Liu et al. 2026,primary_empirical,1,0,0,0,0,0,0,1,1,0,0,1,0,1
+S145,Liu et al. 2026,primary_empirical,0,1,0,1,1,1,0,0,0,0,0,1,1,0
+S146,Liu et al. 2026,primary_empirical,1,1,1,0,0,0,0,0,0,0,0,1,1,0
+S147,Maddila et al. 2026,primary_empirical,1,0,0,1,1,0,0,1,1,1,0,1,1,1
+S148,Melo et al. 2026,primary_empirical,0,0,0,1,1,0,0,0,0,0,0,1,1,0
+S149,Monperrus 2026,vision_or_proposal,0,0,0,1,0,0,0,0,1,1,0,0,0,0
+S150,Ni & Li 2026,primary_empirical,0,0,0,1,0,0,0,0,1,0,0,1,0,1
+S151,Oliveira et al. 2026,primary_empirical,0,1,0,0,0,0,0,0,1,1,1,0,1,1
+S152,Pan et al. 2026,primary_empirical,0,0,0,0,1,1,0,0,0,0,0,1,0,0
+S153,Park & Kim 2026,primary_empirical,0,1,0,1,0,0,0,0,1,1,0,0,1,1
+S154,Pereira et al. 2026,primary_empirical,0,1,0,1,1,0,0,0,0,0,0,1,1,0
+S155,Pirouzkhah et al. 2026,primary_empirical,0,0,1,0,0,1,0,0,0,0,0,1,0,0
+S156,Pirouzkhah et al. 2026,primary_empirical,0,0,1,0,1,0,0,0,0,0,0,1,0,0
+S157,Prabakar D et al. 2026,primary_empirical,1,1,1,0,0,0,0,0,0,0,0,1,1,0
+S158,Qiu & Gill 2026,primary_empirical,0,1,1,0,0,0,0,0,0,0,0,1,1,0
+S159,Selvanayagam & Ghaleb 2026,primary_empirical,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+S160,Sidot 2026,primary_empirical,0,0,0,1,0,0,0,0,0,0,0,1,0,0
+S161,K. Sun et al. 2025,primary_empirical,0,1,0,0,1,0,0,0,1,1,0,0,1,1
+S162,Sun et al. 2026,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,1,0,0
+S163,Tantithamthavorn et al. 2026,primary_empirical,0,1,0,0,1,0,0,0,1,1,0,1,1,1
+S164,Tantithamthavorn et al. 2026,primary_empirical,0,0,0,0,1,0,0,0,0,0,0,1,1,1
+S165,Thornton 2026,primary_empirical,0,0,0,1,1,0,0,0,0,0,0,1,0,0
+S166,Tufano 2026,vision_or_proposal,0,1,0,0,1,0,0,0,1,1,0,0,0,0
+S167,Wang et al. 2026,primary_empirical,0,0,0,1,1,0,0,0,0,0,0,1,1,0
+S168,Wang et al. 2026,primary_empirical,0,0,1,0,1,1,0,0,0,0,0,1,0,0
+S169,Wang et al. 2026,primary_empirical,1,1,1,1,1,1,0,0,0,0,0,1,1,0
+S170,Weiss et al. 2026,primary_empirical,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+S171,Xiang et al. 2026,primary_empirical,0,0,0,1,1,0,0,0,0,0,0,1,0,0
+S172,Xie et al. 2026,primary_empirical,1,0,0,0,1,0,0,0,0,0,0,1,0,0
+S173,Xiong et al. 2026,primary_empirical,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+S174,You et al. 2026,primary_empirical,0,0,0,0,1,1,0,0,1,1,0,1,0,1
+S175,Yu et al. 2026,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,1,1,0
+S176,Yu et al. 2026,primary_empirical,0,1,0,0,0,1,0,0,0,0,0,0,1,0
+S177,Yu et al. 2026,primary_empirical,0,0,0,0,1,1,0,0,0,0,0,1,0,0
+S178,Zhang et al. 2025,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,0,1,0
+S179,Zhang et al. 2026,primary_empirical,0,1,0,1,1,1,0,0,0,0,0,1,0,0
+S180,Zhang et al. 2026,primary_empirical,0,1,0,1,1,1,0,0,0,0,0,1,1,0
+S181,Zhang et al. 2026,primary_empirical,0,1,0,0,1,1,0,0,0,0,0,1,1,0
+S182,Zhao et al. 2026,primary_empirical,0,1,0,1,0,1,0,0,0,0,0,1,1,0
+S183,Zhao et al. 2026,primary_empirical,0,1,0,1,1,1,0,0,0,0,0,1,1,0
+S184,Zheng et al. 2026,primary_empirical,0,1,0,1,1,1,0,0,0,0,0,1,1,0
+S185,Zhong et al. 2026,primary_empirical,0,1,0,0,1,0,0,0,1,1,0,0,1,1
+S186,Zhong et al. 2026,primary_empirical,0,0,0,0,0,0,0,0,1,1,0,0,0,1
+S187,Zietsman 2026,vision_or_proposal,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+S188,Çağlar et al. 2026,primary_empirical,0,0,0,0,1,1,0,0,0,0,0,1,0,0
+S189,Crandall et al. 2023,primary_empirical,0,1,0,0,0,0,0,0,1,1,1,0,1,0
+S190,Pornprasit et al. 2023,primary_empirical,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+S191,Adapa et al. 2024,primary_empirical,0,1,0,0,0,0,0,0,1,0,0,1,0,0
+S192,Chowdhury et al. 2024,vision_or_proposal,0,1,0,1,0,0,0,0,1,1,0,0,0,0
+S193,Crandall et al. 2024,primary_empirical,0,1,0,0,0,0,0,0,0,1,1,0,1,0
+S194,Kartal et al. 2024,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+S195,Smolić et al. 2024,primary_empirical,0,1,0,0,0,0,0,0,0,0,1,1,1,0
+S196,Abdalgalil et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+S197,Aradhya et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+S198,Gogri et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+S199,Heumüller & Ortmeier 2025,primary_empirical,0,1,0,0,1,0,0,0,0,0,0,1,1,0
+S200,Kakimoto et al. 2025,primary_empirical,0,0,0,1,0,0,0,0,0,0,0,1,0,0
+S201,Khandelwal & Malepati 2025,primary_empirical,0,1,0,0,0,0,0,1,0,0,0,0,1,0
+S202,Kumar & Coutinho 2025,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,0,1,0
+S203,Nimraka et al. 2025,vision_or_proposal,0,1,0,1,0,0,0,1,0,0,0,0,0,0
+S204,Sharanarthi & Polineni 2025,primary_empirical,0,1,0,1,0,0,0,0,0,1,0,0,1,0
+S205,Sharanarthi & Polineni 2025,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,0,0
+S206,Tseng et al. 2025,primary_empirical,0,1,0,0,0,0,0,0,0,1,1,0,1,0
+S207,Vidyavathi et al. 2025,primary_empirical,0,1,0,1,0,0,0,0,1,0,0,1,0,0
+S208,Wang et al. 2025,primary_empirical,0,0,1,0,1,0,0,0,0,0,0,1,1,0
+S209,Yang & Chen 2025,primary_empirical,0,1,0,1,0,0,0,0,1,0,0,1,0,1
+S210,Yao & Zheng 2025,primary_empirical,0,0,0,0,0,0,1,0,0,0,0,1,0,0
+S211,Akcay et al. 2026,primary_empirical,0,1,0,0,0,0,0,0,1,0,0,1,1,0
+S212,Bhardwaj 2026,primary_empirical,0,0,0,1,0,0,0,0,1,0,0,1,1,0
+S213,Cao et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,0,0
+S214,Dimopoulou & Pastore 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,0,1,0
+S215,Hammami et al. 2026,primary_empirical,0,0,0,0,0,1,0,0,0,0,0,1,0,0
+S216,Jayaratne & Bhareti 2026,primary_empirical,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+S217,Jothi et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,0,0
+S218,Kumar et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,1,1,0,1,1,0
+S219,Mi et al. 2026,primary_empirical,0,0,1,0,1,1,0,0,0,0,0,1,1,0
+S220,Miriyala et al. 2026,primary_empirical,0,0,0,0,0,0,0,1,0,0,0,1,1,0
+S221,Moussa & Youssef 2026,primary_empirical,0,1,1,1,0,0,0,0,0,0,1,1,0,0
+S222,Muppidi et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,1,1,0,1,1,0
+S223,Rajput et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,1,0
+S224,Saleem et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,0,0
+S225,Sangeetha et al. 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,0,0
+S226,Saurabh et al. 2026,primary_empirical,0,1,0,0,0,0,0,0,1,0,0,0,1,0
+S227,Shekar et al. 2026,primary_empirical,0,1,0,0,0,0,0,0,0,0,1,1,0,0
+S228,Song et al. 2026,primary_empirical,0,0,1,0,0,1,0,0,0,0,0,1,1,0
+S229,Zhao 2026,primary_empirical,0,1,0,1,0,0,0,0,0,0,0,1,0,0

@@ -1,0 +1,80 @@
+Original id,Study,Venue,Found in IEEE,Found in ACM DL,Found in arXiv
+P000,Lee & Joe 2025,"IEEE Access (vol. 13, 2025; venue inferred from DOI prefix 10.1109/ACCESS)",1,0,0
+P001,Park & Kim 2026,"Information and Software Technology (vol. 200, 108293; Special issue 'Software Architecture for AI-Driven Systems')",0,0,0
+P003,Almeida et al. 2024,"SoftwareX (vol. 26, 101677; Original software publication)",0,0,0
+P004,Trakoolgerntong et al. 2025,2025 32nd Asia-Pacific Software Engineering Conference (APSEC),1,0,1
+P005,Vijayvergiya et al. 2024,"Proceedings of the 1st ACM International Conference on AI-Powered Software (AIware '24), Porto de Galinhas, Brazil",0,1,1
+P007,"Alami, Jensen & Ernst 2025","ACM Transactions on Software Engineering and Methodology (TOSEM), Vol. 34, No. 8, Article 233",0,1,1
+P011,Jin & Chen 2026,"arXiv preprint (arXiv:2603.00539v1 [cs.SE], 28 Feb 2026)",0,1,1
+P013,Chen 2025,"33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion '25), Trondheim, Norway",0,1,0
+P014,Centellas-Claros 2025,"33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion '25), Trondheim, Norway",0,0,0
+P015,Prabakar et al. 2026,"Journal of Computer Languages (vol. 87, 101396)",0,0,0
+P016,Ramesh et al. 2025,"arXiv preprint (arXiv:2507.19115v2 [cs.SE], 31 Jul 2025)",1,0,1
+P017,"Cihan, Haratian et al. 2025",2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP),1,1,1
+P020,Rahman et al. 2024,"2024 IEEE/ACM 3rd International Conference on AI Engineering - Software Engineering for AI (CAIN 2024), Lisbon, Portugal",1,1,1
+P021,T. Sun et al. 2025,33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion ’25),0,1,1
+P022,Ben Sghaier et al. 2027,Empirical Software Engineering (accepted manuscript; arXiv preprint),0,1,1
+P023,Zeng et al. 2025,arXiv (cs.SE),0,0,0
+P025,Tang et al. 2025,2025 IEEE 36th International Symposium on Software Reliability Engineering (ISSRE),1,0,0
+P026,Naulty et al. 2025,arXiv (cs.CR),1,0,1
+P027,L. Wang et al. 2025,2025 IEEE/ACM 33rd International Conference on Program Comprehension (ICPC),1,1,0
+P030,Naik et al. 2025,"Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT 2025), Volume 1: Long Papers",0,0,1
+P039,Li et al. 2025,"Automated Software Engineering (Springer), vol. 32, article 25",0,1,0
+P041,Tufano et al. 2024,arXiv (cs.SE) preprint in IEEE journal template,1,1,1
+P044,Jaoua et al. 2025,arXiv (cs.SE),1,0,1
+P045,İçöz & Biricik 2026,"Applied Sciences (MDPI), vol. 16, article 1875",0,0,0
+P048,Tufano et al. 2025,arXiv (cs.SE),1,1,1
+P051,Cândido et al. 2027,"The Journal of Systems and Software, vol. 243, article 113069 (Special issue 'AI for SA')",0,0,0
+P053,K. Sun et al. 2025,arXiv (cs.SE),1,0,1
+P057,Işık et al. 2025,2025 IEEE/ACM Second International Conference on AI Foundation Models and Software Engineering (Forge),1,1,0
+P058,"Cihan, İçöz et al. 2025",arXiv (cs.SE),0,0,1
+P060,Widyasari et al. 2025,"arXiv (cs.SE); ACM journal template without journal name (“1, 1 (October 2024), 29 pages”, DOI placeholder XXXXXXX)",0,1,1
+P062,"Lu, Li et al. 2024","Automated Software Engineering (Springer), vol. 31, article 71",0,0,0
+P063,Fan et al. 2025,arXiv (cs.SE); ACM journal template without journal name (“Publication date: July 2024”),0,1,1
+P064,Guo et al. 2024,"46th IEEE/ACM International Conference on Software Engineering (ICSE 2024), Lisbon, Portugal",1,1,1
+P066,Nguyen et al. 2025,arXiv (cs.SE),1,0,1
+P067,Caumartin et al. 2025,"2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",1,0,1
+P070,Yu et al. 2025,ACM Transactions on Software Engineering and Methodology (TOSEM),0,1,0
+P071,Pornprasit & Tantithamthavorn 2024,"Information and Software Technology, vol. 175, article 107523",0,1,1
+P074,Rao et al. 2025,"33rd ACM International Conference on the Foundations of Software Engineering (FSE Companion ’25), Trondheim, Norway",0,1,0
+P075,Mariotto et al. 2025,2025 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM),1,1,0
+P078,Amro & Alalfi 2026,"arXiv preprint (cs.SE), arXiv:2509.13650v1",0,0,1
+P079,Khelifi et al. 2024,2024 IEEE International Conference on Source Code Analysis and Manipulation (SCAM),1,0,0
+P080,Ben Sghaier et al. 2025,"arXiv preprint (cs.SE), arXiv:2502.03425v1",1,1,1
+P081,Ahmed & Eisty 2025,Empirical Software Engineering (manuscript header); file is arXiv:2501.06738v1,0,1,1
+P084,Alami & Ernst 2025,2025 IEEE/ACM 18th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE),1,1,1
+P085,Ren et al. 2025,"IEEE Transactions on Software Engineering, vol. 51, no. 12 (December 2025)",1,0,0
+P088,Lin et al. 2024,"arXiv preprint (cs.SE), arXiv:2402.03777v1",1,0,1
+P089,"Lu, Tang & Liu 2023",2023 30th Asia-Pacific Software Engineering Conference (APSEC),1,0,0
+P090,Borgalli et al. 2026,"Automated Software Engineering, 33:115 (2026)",0,0,0
+P091,Kazemi et al. 2025,2025 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM),1,1,0
+P092,Zhang et al. 2025,"arXiv preprint (cs.SE), arXiv:2512.01356v2",1,1,1
+P097,"Lu, Yu et al. 2023","arXiv preprint (cs.SE), arXiv:2308.11148v2",1,0,1
+P100,Rybalchenko & Al-Turany 2025,"EPJ Web of Conferences 337, 01066 (2025) - CHEP 2024 (Conference on Computing in High Energy and Nuclear Physics) proceedings",0,0,0
+P105,Watanabe et al. 2024,28th International Conference on Evaluation and Assessment in Software Engineering (EASE 2024),0,1,0
+P106,Oukhay et al. 2025,"2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",1,0,0
+P107,Castaldi 2025,"Middle Georgia State University, School of Computing (research paper for the Doctor of Science in Information Technology degree)",0,0,0
+P111,Motupalli & Choi 2025,2025 Silicon Valley Cybersecurity Conference (SVCC),1,0,0
+P112,Aðalsteinsson et al. 2025,arXiv (cs.SE),1,1,1
+P113,K. Wang et al. 2025,arXiv (cs.SE),1,1,1
+P114,Jensen et al. 2024,"3rd International Workshop on Natural Language based Software Engineering (NLBSE 2024), per ACM reference format; file is the arXiv version",1,1,1
+P116,Gullstrand Heander et al. 2025,FSE Companion ’25: 33rd ACM International Conference on the Foundations of Software Engineering (Companion Proceedings),0,0,0
+P117,Davila et al. 2024,"IEEE Software (Focus: Generative AI for Software Engineering), vol. 41, no. 6",1,1,0
+P118,Collante et al. 2025,arXiv (cs.SE),0,0,1
+P119,Gao et al. 2025,arXiv (cs.SE),0,1,1
+P120,Pirouzkhah et al. 2026,"Empirical Software Engineering, 31:47",0,1,0
+P121,Liu et al. 2025,arXiv (cs.SE),1,1,1
+P122,"Lu, Jiang et al. 2025","Proceedings of the 42nd International Conference on Machine Learning (ICML 2025), PMLR 267, Vancouver (text is arXiv:2505.17928v2)",0,1,1
+P124,Nashaat & Miller 2024,"IEEE Transactions on Software Engineering, vol. 50, no. 9 (September 2024)",1,1,0
+P125,Parra & Willingham 2025,2025 IEEE/ACM 37th International Conference on Software Engineering Education and Training (CSEE&T),1,0,0
+P126,Jin & Chen 2025,"ASE ’25 (IEEE/ACM International Conference on Automated Software Engineering), Seoul, as printed in the ACM template; text is arXiv:2508.12358v1",1,1,1
+P128,Kolhatkar et al. 2025,arXiv preprint arXiv:2508.11717v1 (no venue printed),1,0,1
+P129,Ek & Pavlov 2025,"Bachelor’s thesis (16 ECTS, Computer Engineering), Department of Computer and Information Science, Linköping University; LIU-IDA/LITH-EX-G–25/024–SE",0,0,0
+P130,Goldman et al. 2025,arXiv preprint arXiv:2510.05450v1 (no venue printed),1,1,1
+P132,Peng et al. 2025,arXiv preprint arXiv:2510.12186v1 (no venue printed),1,1,1
+,,,,,
+IEEE Xplore,"{""indexed_controls"": 21, ""retrieved"": 21, ""recall"": 1.0, ""missed"": []}",,,,
+ACM DL,"{""indexed_controls"": 19, ""retrieved"": 17, ""recall"": 0.895, ""missed"": [""Centellas-Claros 2025"", ""Gullstrand Heander et al. 2025""]}",,,,
+arXiv,"{""indexed_controls"": 27, ""retrieved"": 26, ""recall"": 0.963, ""missed"": [""Zeng et al. 2025""]}",,,,
+any_source,"{""controls"": 73, ""retrieved"": 60}",,,,
+note,"""Control set = the 73 studies of the original corpus (WoS). A control is \""indexed\"" in a source when it is published by that publisher (IEEE, ACM, incl. joint IEEE/ACM venues) or posted on arXiv; retrieval checked by normalized title match (difflib >=0.85) against the exported result lists.""",,,,

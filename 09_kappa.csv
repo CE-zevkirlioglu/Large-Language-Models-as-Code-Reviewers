@@ -1,0 +1,30 @@
+Measure,n completed,Observed agreement,Expected agreement,Cohen kappa,
+Title/abstract screening (40),40,0.85,0.5,0.7,
+Full-text screening (20),20,0.8,0.5,0.6,
+Primary focus (20),20,0.65,0.205,0.56,
+Benchmark tier (20),20,0.85,0.56,0.659,
+Human tier (20),20,0.9,0.52,0.792,
+Deployment tier (20),20,0.9,0.675,0.692,
+,,,,,
+"Sample: 40 title/abstract records and 20 full-text records drawn at random, stratified by the first reviewer's decision (seed 20261128); 20 included primary studies drawn at random for coding.",,,,,
+,,,,,
+Disagreements (17) and their resolution by discussion,,,,,
+Stage,Record,Title,First author,Second author,Final decision
+title/abstract,W0475,"What Moves the Ceiling on Automated Audit: from General Code to Scientific Code, Results and Data",include,exclude,exclude
+title/abstract,S0336,Directional Diffusion-Style Code Editing Pre-Training,include,exclude,exclude
+title/abstract,W0242,When Does a Second Model Help? Cross-Model Review in LLM Verification,include,exclude,exclude
+title/abstract,W0443,CodeLock: AI-Powered Real-Time Competitive Programming Platform for Collaborative and Competitive Learning,include,exclude,exclude
+title/abstract,W0116,Automating the Analysis and Generation of Code Changes with Foundation Models,include,exclude,exclude
+title/abstract,S0355,Methods and Techniques of Agentic Software Engineering: A Systematic Literature Review,exclude,include,exclude
+full text,W0141,These Aren't the Reviews You're Looking For How Humans Review AI-Generated Pull Requests,exclude,include,"exclude (written criteria applied, see note)"
+full text,W0457,AI Cannot Review What Humans Catch: A First Look at the Reviews of Agent Instruction Files,exclude,include,"exclude (written criteria applied, see note)"
+full text,W0073,On Unified Prompt Tuning for Request Quality Assurance in Public Code Review,exclude,include,"exclude (written criteria applied, see note)"
+full text,S0211,Intention is All You Need: Refining Your Code from Your Intention,include,exclude,"include (written criteria applied, see note)"
+primary focus,S060,On Assessing the Relevance of Code Reviews Authored by Generative Models,evaluation_benchmark,data_quality,evaluation_benchmark
+primary focus,S139,Using Agentic AI for contextualized and multifaceted code review at Ericsson,comment_generation,workflow_human,workflow_human
+primary focus,S098,BitsAI-CR: Automated Code Review via LLM in Practice,comment_generation,code_refinement,comment_generation
+primary focus,S101,SGCR: A Specification-Grounded Framework for Trustworthy LLM Code Review,comment_generation,defect_security,defect_security
+primary focus,S112,Philosophical Dispositions as Behavioral Constraints for AI-Assisted Code Review: An Empirical Study,comment_generation,workflow_human,workflow_human
+primary focus,S155,The price of precision: the cost of preprocessing for automated code revision in code review,data_quality,code_refinement,code_refinement
+primary focus,S067,CRScore++: Reinforcement Learning with Verifiable Tool and AI Feedback for Code Review,comment_generation,evaluation_benchmark,evaluation_benchmark
+"Note: after discussion, the written eligibility criteria decided four full-text cases: W0457 (only version posted after 1 Oct 2026), W0073 (preliminary version of included study KP-PCR) and W0141 (code review only the setting) remain excluded, and S0211 (code refinement from review comments) remains included.",,,,,
